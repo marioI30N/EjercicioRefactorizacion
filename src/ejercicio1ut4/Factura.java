@@ -9,6 +9,7 @@ package ejercicio1ut4;
  * @author mario
  */
 public class Factura {
+    //Clase refactorizada con Patrón Extract Class
     private String nombre;
     private double precio;
     private int cantidad;
